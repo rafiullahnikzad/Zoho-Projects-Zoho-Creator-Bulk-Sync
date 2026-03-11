@@ -37,8 +37,8 @@ This script is a **Zoho Creator Custom Function** (automation trigger) that:
 
 | Scenario | Detail |
 |---|---|
-| **Portal** | `bairquality` (Zoho Creator app) |
-| **Zoho Projects Portal ID** | `783442526` |
+| **Portal** | `baality` (Zoho Creator app) |
+| **Zoho Projects Portal ID** | `700000526` |
 | **Total Projects** | ~8,500+ |
 | **Pages Required** | 86 pages × 100 records |
 | **Trigger** | Manually executed page-by-page as a Custom Function |
@@ -65,7 +65,7 @@ This script is a **Zoho Creator Custom Function** (automation trigger) that:
 
 | Requirement | Details |
 |---|---|
-| Zoho Creator App | `bairquality / project-management` |
+| Zoho Creator App | `bauality / project-management` |
 | OAuth Connection (Projects) | Named `project_connection` |
 | OAuth Connection (Creator) | Named `zoho_oauth_connection` |
 | Creator Reports | `Contacts_for_Admins`, `All_Engines`, `All_Locations`, `Projects_for_Admins` |
@@ -162,8 +162,8 @@ Each run produces structured log output:
 
 ```
 === PAGE 7 (index=601) STARTED === Projects fetched: 100
-✅ UPDATED [1983498000010680712] 017791 ... | Client: Pioneer Natural Resources | Engine: ... | Location: ...
-🆕 CREATED [1983498000010682503] 017790 ... | Client: Pioneer Natural Resources | ...
+✅ UPDATED [1983498000010680712] 017791 ... | Client: Pneer Natural Resources | Engine: ... | Location: ...
+🆕 CREATED [1983498000010682503] 017790 ... | Client: Pneer Natural Resources | ...
 ⚠️ Engine not found (skipping): XBC Giddings 1000 HW TB : C-604 (K-2067) - SN# N6W01422
 ⚠️ Location not found (skipping): Banay Treating Facility
 🆕 CLIENT CREATED: New Customer Name
